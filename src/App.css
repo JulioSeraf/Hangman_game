@@ -1,13 +1,17 @@
 body{
     position: relative;
+    overflow: hidden;
     background-color: lightblue;
 }
 body::before{
     content: "";
     position: absolute;
-    inset: 0;
-     background-image: url("img/cores-4552918_1280.jpg");
+    width: 100vw;
+    height: 100vh;
+    background-image: url("img/cores-4552918_1280.jpg");
     background-repeat: no-repeat;
+    background-size: cover;
+    opacity: .3;
     transform: rotate(90deg);
     z-index: -1;
 }
