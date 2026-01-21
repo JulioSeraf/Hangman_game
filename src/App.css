@@ -1,0 +1,13 @@
+body{
+    position: relative;
+    background-color: lightblue;
+}
+body::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+     background-image: url("img/cores-4552918_1280.jpg");
+    background-repeat: no-repeat;
+    transform: rotate(90deg);
+    z-index: -1;
+}
