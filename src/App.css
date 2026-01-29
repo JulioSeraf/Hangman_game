@@ -1,4 +1,5 @@
 body{
+    
     position: relative;
     overflow: hidden;
     background-color: lightblue;
@@ -12,6 +13,12 @@ body::before{
     background-repeat: no-repeat;
     background-size: cover;
     opacity: .3;
-    transform: rotate(90deg);
     z-index: -1;
+}
+#root{
+    width:100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }

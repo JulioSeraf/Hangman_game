@@ -1,6 +1,5 @@
- import './home.module.css'
+ import './home.css';
  function HomePage() {
-
     return (
         <section className="homePage">
             <div className="homeDivTitulo">
@@ -9,7 +8,7 @@
                 <sub className="gameText">Game</sub>
             </div>
             <button className="butPlay">
-                <img src="./src/img/jugar.png " alt="play icon, imagen: Flaticon.com" />
+                <img src="./src/img/tocar.png" alt="play icon, imagen: Flaticon.com" />
             </button>
         </section>
     )

@@ -1,6 +1,6 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
-import './reset.module.css'
+import './reset.css'
 import App from './App.jsx'
 
 createRoot(document.getElementById('root')).render(
